@@ -1,0 +1,51 @@
+name: voice_generator
+description: "Offline multi-speaker AI voice generation: local LLM script writing + local TTS."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management & navigation
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+
+  # Local LLM (llama.cpp / GGUF via FFI)
+  llama_cpp_dart: ^0.2.2
+
+  # Offline neural TTS (Piper / VITS / Kokoro ONNX models)
+  sherpa_onnx: ^1.10.46
+
+  # System offline TTS fallback (device voices, no download needed)
+  flutter_tts: ^4.2.2
+
+  # Audio playback
+  just_audio: ^0.9.46
+
+  # Storage
+  hive_ce: ^2.10.1
+  hive_ce_flutter: ^2.2.0
+  path_provider: ^2.1.5
+  path: ^1.9.0
+
+  # Model downloads (optional; app works fully offline after install)
+  dio: ^5.8.0
+
+  # Export / share
+  share_plus: ^10.1.4
+
+  uuid: ^4.5.1
+  collection: ^1.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
